@@ -2,7 +2,11 @@ package se.bytebase;
 
 import se.bytebase.originator.TextEditor;
 
-// Goal: Refactor to use the Memento pattern
+// TODO: No undo/redo functionality yet.
+// Create an EditorMemento that stores text, cursor position and clipboard.
+// Add save() and restore() to TextEditor.
+// Create an UndoManager that keeps history and can undo/redo.
+// BONUS: Add a peek/timestamp feature to see when a snapshot was saved.
 public class Main {
   public static void main(String[] args) {
     TextEditor editor = new TextEditor();
@@ -17,7 +21,5 @@ public class Main {
 
     editor.delete(0, 4);
     System.out.println("Efter delete: " + editor);
-
-    // TODO: Implement undo/redo using Memento pattern
   }
 }
