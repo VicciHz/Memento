@@ -28,18 +28,6 @@ public class TextEditor {
     cursorPosition = Math.min(cursorPosition, text.length());
   }
 
-  // Spara tillstånd
-  public EditorMemento save() {
-    return new EditorMemento(text.toString(), cursorPosition, clipboard);
-  }
-
-  // Återställ tillstånd
-  public void restore(EditorMemento memento) {
-    this.text = new StringBuilder(memento.getText());
-    this.cursorPosition = memento.getCursorPosition();
-    this.clipboard = memento.getClipboard();
-  }
-
   public String getText() {
     return text.toString();
   }
